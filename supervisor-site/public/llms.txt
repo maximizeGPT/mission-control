@@ -1,0 +1,28 @@
+# Supervisor
+
+> Auto-accept takes you out of the loop. Supervisor takes your place. Supervisor is a local, private macOS app that supervises your Claude Code sessions — it answers their questions in plain language, keeps them moving when you step away, and pauses destructive actions with a one-line explanation of why. Run Claude Code while you sleep, without babysitting it.
+
+Supervisor is loop-engineering as software. It runs on your Mac (macOS 13+), you bring your own Anthropic API key, and nothing leaves your machine. It can drive roughly 8 concurrent sessions (4 terminal, 4 desktop) with zero keyboard touches: it reads your corpus plus each session's repo, generates a per-session `principles.md`, and types the prompts itself. Current status: v0.1.3 shipped, branded onboarding done, macOS download available soon, waitlist open.
+
+## What it does
+
+- [Supervise sessions unattended](https://supervisor-site-taupe.vercel.app/): Answers a coding agent's questions in plain language and keeps it progressing when you're away from the keyboard.
+- [Pause destructive actions](https://supervisor-site-taupe.vercel.app/): Stops risky or irreversible steps and surfaces a one-line reason so you decide, not the auto-accept prompt.
+- [Run many sessions at once](https://supervisor-site-taupe.vercel.app/): Coordinates about 8 concurrent Claude Code sessions (4 terminal, 4 desktop) hands-free.
+- [Per-session principles](https://supervisor-site-taupe.vercel.app/): Reads your corpus and each session's repo, then generates a tailored `principles.md` that governs how it steers that session.
+
+## Getting started
+
+- [Join the waitlist](https://supervisor-site-taupe.vercel.app/): Sign up for early access to the macOS app.
+
+## Details
+
+- Platform: macOS 13 or later.
+- Model access: Bring your own Anthropic API key.
+- Privacy: Fully local — your code, prompts, and corpus never leave your Mac.
+- Category: Developer tools, AI agents, loop engineering.
+- Compared to auto-accept: Auto-accept blindly approves; Supervisor reads context and makes a judgment, taking your place in the loop rather than removing the loop entirely.
+
+## Contact
+
+- [Product site & waitlist](https://supervisor-site-taupe.vercel.app/)
